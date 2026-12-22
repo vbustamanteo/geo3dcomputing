@@ -1,0 +1,22 @@
+# Normalización automática de saltos de línea
+* text=auto
+
+# Archivos de código fuente y scripts (LF)
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.gd text eol=lf
+*.gdshader text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+CMakeLists.txt text eol=lf
+
+# Archivos binarios (sin conversión de saltos de línea)
+*.docx binary
+*.pptx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.tif binary
+*.scn binary

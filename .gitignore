@@ -1,0 +1,27 @@
+# Artefactos de compilación C++ / CMake
+build/
+**/build/
+*.o
+*.a
+*.so
+compile_commands.json
+
+# Caché local de Godot Engine
+geo-3d-viewer/.godot/
+
+# Archivos temporales y bloqueos de LibreOffice / Microsoft Office
+.~lock.*
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Configuración local de IDE y sistema operativo
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Borradores históricos previos (comenta esta línea si deseas subirlos a GitHub)
+anterior/

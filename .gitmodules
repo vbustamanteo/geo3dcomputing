@@ -1,0 +1,8 @@
+[submodule "geo-3d-viewer"]
+	path = geo-3d-viewer
+	url = https://github.com/vbustamanteo/geo3dviewer.git
+	branch = master
+[submodule "geo-3d-viewer-c"]
+	path = geo-3d-viewer-c
+	url = https://github.com/vbustamanteo/geo3dprocessing.git
+	branch = master
